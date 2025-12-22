@@ -1,0 +1,11 @@
+---
+layout: post
+title:  "Rocket League Articles @ Dignitas"
+date:   2022-05-23 21:21:53 +00:00
+image: /images/dignitas.png
+categories: Team
+course: "Dignitas Rocket League"
+author: "Ryan Divan"
+website: "https://dignitas.gg/articles?author=xeno"
+---
+During a tenure at <a href="dignitas.gg">Dignitas</a> as a senior staff writer, I produced 20+ Rocket League articles featuring educational content and interviews with professional players. I reported on events in the Rocket League Championship Series (RLCS) and analyzed in-game mechanics; I'm particularly proud of my <a href="https://dignitas.gg/articles/an-overview-of-hitboxes-in-rocket-league">hitbox analysis article <a>.
