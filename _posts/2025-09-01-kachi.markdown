@@ -3,7 +3,7 @@ layout: post
 title:  "Kachi: Understanding Your Skincare Spend"
 date:   2025-06-01 22:21:59 +00:00
 image: /images/kachi.png
-categories: research
+categories: venture
 author: "Ryan Divan"
 venue: "Mendocino Food Consulting"
 ---

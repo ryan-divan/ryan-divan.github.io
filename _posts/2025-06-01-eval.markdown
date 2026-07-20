@@ -3,8 +3,8 @@ layout: post
 title:  "EVAL Gaming: Connecting Esports Athletes to Scholarships"
 date:   2025-06-02 22:21:59 +00:00
 image: /images/eval.jpg
-categories: research
-author: "Leo Keselman"
+categories: venture
+author: "Ryan Divan"
 venue: "Keller Center eLab Accelerator"
 website: https://evalgaming.com
 ---
