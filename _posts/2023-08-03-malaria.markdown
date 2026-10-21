@@ -3,7 +3,7 @@ layout: post
 title:  "Combating Malaria: A Drug Discovery Approach Using Thiazole Derivatives Against PfPKG Enzymes"
 date:   2023-08-03 22:21:59 +00:00
 image: /images/malaria.png
-categories: previous-research
+categories: archive
 author: "Ryan Divan"
 paper: /pdfs/malaria.pdf
 authors: "Hari Bezwada, Michelle Cheon, <strong>Ryan Divan </strong>, Hannah Escritor, Michelle Kagramian, Isha Korgaonkar, Maya MacAdams, Udgita Pamidigantam, Richard Pilny, Eleanor Race, Angadh Singh, Nathan Zhang, LeeAnn Nguyen, Dr. Fina Liotta"

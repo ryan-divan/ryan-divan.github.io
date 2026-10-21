@@ -1,0 +1,24 @@
+{% assign p = include.post %}
+<article class="item{% if include.featured %} featured{% endif %}">
+  {% if include.featured and p.image %}<img class="thumb" src="/tn{{ p.image }}" alt="">{% endif %}
+  <div>
+    <p class="title">{{ p.title }}</p>
+    {% if p.authors %}<p class="meta">{{ p.authors }}</p>{% endif %}
+    {% if p.venue %}<p class="meta venue">{{ p.venue }}{% unless p.hide_year %}, {{ p.date | date: "%Y" }}{% endunless %}</p>{% endif %}
+    {% if p.period %}<p class="meta">{{ p.period }}</p>{% endif %}
+    <div class="desc">{{ p.content }}</div>
+    {% if p.paper or p.arxiv or p.report or p.code or p.slides or p.poster or p.video or p.website or p.forthcoming %}
+    <div class="links">
+      {% if p.paper %}<a href="{{ p.paper }}">Paper</a>{% endif %}
+      {% if p.arxiv %}<a href="{{ p.arxiv }}">arXiv</a>{% endif %}
+      {% if p.report %}<a href="{{ p.report }}">Report</a>{% endif %}
+      {% if p.code %}<a href="{{ p.code }}">Code</a>{% endif %}
+      {% if p.slides %}<a href="{{ p.slides }}">Slides</a>{% endif %}
+      {% if p.poster %}<a href="{{ p.poster }}">Poster</a>{% endif %}
+      {% if p.video %}<a href="{{ p.video }}">Video</a>{% endif %}
+      {% if p.website %}<a href="{{ p.website }}">Website</a>{% endif %}
+      {% if p.forthcoming %}<span class="status">{{ p.forthcoming | capitalize }} forthcoming</span>{% endif %}
+    </div>
+    {% endif %}
+  </div>
+</article>

@@ -5,7 +5,7 @@ date:   2025-03-01 12:00:00 +00:00
 image: /images/LU.png
 categories: current-research
 author: "Ryan Divan"
-authors: "PI: Professor Marc Gilles, Princeton University"
-period: "2025 - Present"
+authors: "With Prof. Marc Gilles, Princeton University"
+period: "2025–present"
 ---
-I am researching extensions to the theory and implementation of the randomly pivoted LU factorization algorithm, building upon existing work on the algorithm produced in <a href="https://arxiv.org/abs/2601.22344">Low-Rank Approximation by Randomly Pivoted LU</a> (Gilles and Wilber, 2026) and the related RPCholesky algorithm in <a href="https://arxiv.org/abs/2207.06503">Randomly pivoted Cholesky: Practical approximation of a kernel matrix with few entry evaluations</a> (Chen et al. 2024).
+Extending the theory and implementation of randomly pivoted LU, building on <a href="https://arxiv.org/abs/2601.22344">Gilles and Wilber (2026)</a> and the randomly pivoted Cholesky algorithm of <a href="https://arxiv.org/abs/2207.06503">Chen et al. (2024)</a>.

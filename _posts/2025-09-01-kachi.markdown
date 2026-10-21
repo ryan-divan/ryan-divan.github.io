@@ -1,10 +1,10 @@
 ---
 layout: post
-title:  "Kachi: Understanding Your Skincare Spend"
+title:  "Kachi"
 date:   2025-06-01 22:21:59 +00:00
 image: /images/kachi.png
 categories: venture
 author: "Ryan Divan"
-venue: "Mendocino Food Consulting"
+authors: "With Dr. Bryan Quoc Le, <a href=\"https://www.mendocinofoodconsulting.com/\">Mendocino Food Consulting</a>, 2025"
 ---
-Alongside Dr. Bryan Quoc Le at <a href = "https://www.mendocinofoodconsulting.com/"> Mendocino Food Consulting </a>, I developed Kachi, an app that used a proprietary scoring algorithm based on bioactivity and publications to rank consumers' skincare products across three main categories: efficacy, value, and markup. I brought the app from a spreadsheet to a web app, incorporating RAG for more effective scanning and analysis, and we ultimately exited to a client.
+An app that ranks skincare products on efficacy, value, and markup using a scoring algorithm grounded in bioactivity data and published research. I took it from a spreadsheet to a web app with retrieval-augmented product analysis, and we exited to a client.
