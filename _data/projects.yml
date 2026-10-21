@@ -1,0 +1,28 @@
+main:
+
+  - title: "Random sampling for matrix factorizations and linear solvers"
+    authors: With Prof. Marc Aurèle Gilles, Princeton Program in Applied and Computational Mathematics
+    conference_short: Ongoing
+    conference: October 2025 to present. Includes the best available bounds for randomly pivoted LU under spectral decay assumptions.
+    image: ./assets/img/work/random-sampling.png
+
+  - title: "Knowledge graphs for autoformalization in Lean"
+    authors: UCLA expMath group, advised by Profs. Andrea Bertozzi and Terence Tao
+    conference_short: UCLA
+    conference: Summer 2026. Featured in Andrea Bertozzi's IPAM talk "Verification, Mathematics, and Algorithms in the Age of AI."
+    notes: Papers forthcoming
+    image: ./assets/img/work/expmath.png
+
+  - title: "Low-rank kernel approximation for Gaussian mixture models"
+    authors: Directed Reading Program, Princeton Mathematics, mentored by Liu Zhang
+    conference_short: DRP
+    conference: Spring 2026. Error bounds for low-rank factorizations of GMM kernels; results in preparation for JMM 2027.
+    image: ./assets/img/work/gmm-kernels.png
+
+  - title: "Numerical methods for the radiative transport equation"
+    authors: Rishi Dadlani, <strong>Ryan Divan</strong>, Sanandan Ojha, and Gavin Ratcliff
+    conference_short: TAMU
+    conference: Texas A&M PDE Summer School, 2026.
+    pdf: ./assets/files/radiation_transport.pdf
+    code: https://github.com/ryan-divan/radiation-transport
+    image: ./assets/img/work/radiative-transport.png

@@ -1,0 +1,43 @@
+# Basic Information
+title: Ryan Divan
+position: Undergraduate, Mathematics
+affiliation: Princeton University
+affiliation_link: https://www.math.princeton.edu/
+email: ryan.divan (at) princeton.edu
+
+# Search Engine Optimization (SEO)
+keywords: Ryan Divan, Princeton, mathematics, randomized numerical linear algebra, low-rank approximation, numerical analysis
+description: Ryan Divan, mathematics at Princeton University. Randomized numerical linear algebra and low-rank approximation.
+canonical: https://ryandivan.com/
+url: https://ryandivan.com
+baseurl: ""
+
+# Links
+# If you don't need one of them, you may delete the corresponding line.
+github_link: https://github.com/ryan-divan
+linkedin: https://www.linkedin.com/in/ryan-divan
+# google_scholar: https://scholar.google.com/citations?user=...
+# cv_link: assets/files/cv.pdf
+
+# Images
+avatar: ./assets/img/avatar.png
+favicon: ./assets/img/favicon.ico
+favicon_dark: ./assets/img/favicon.ico
+
+# Footnote
+enable_footnote: true
+
+# Auto Dark Mode
+auto_dark_mode: true
+
+# Font: "Serif" or "Sans Serif"
+font: "Serif"
+
+# The following files will be removed from the generated website.
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - LICENSE
+  - CNAME
+  - vendor/

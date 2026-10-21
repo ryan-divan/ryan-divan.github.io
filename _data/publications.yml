@@ -1,0 +1,16 @@
+main:
+
+  - title: "Convergence rates of randomly pivoted methods for low-rank approximation"
+    authors: <strong>Ryan Divan</strong> and Marc Aurèle Gilles
+    conference_short: arXiv
+    conference: arXiv preprint arXiv:2609.06287, 2026.
+    pdf: https://arxiv.org/abs/2609.06287
+    image: ./assets/img/work/rp-convergence.png
+
+  - title: "Learning to Restart: Reinforcement Learning for Adaptive GMRES(m)"
+    authors: <strong>Ryan Divan</strong>, Rishabh Mohapatra, and Tyler Pellek
+    conference_short: Conference
+    conference: International Conference on Scientific Computing and Machine Learning, 2026.
+    pdf: ./assets/files/gmres.pdf
+    code: https://github.com/ryan-divan/GMRES_RL
+    image: ./assets/img/work/gmres-rl.png
