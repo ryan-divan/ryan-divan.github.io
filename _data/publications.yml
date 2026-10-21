@@ -1,0 +1,18 @@
+# Papers and preprints, newest first.
+# Fields: title, authors, venue, year, arxiv, pdf, code, slides, image, note
+
+- title: Convergence rates of randomly pivoted methods for low-rank approximation
+  authors: <strong>Ryan Divan</strong> and Marc Aurèle Gilles
+  venue: arXiv preprint 2609.06287
+  year: 2026
+  arxiv: https://arxiv.org/abs/2609.06287
+  pdf: https://arxiv.org/pdf/2609.06287
+  image: /tn/images/LU.png
+
+- title: "Learning to restart: reinforcement learning for adaptive GMRES(m)"
+  authors: <strong>Ryan Divan</strong>, Rishabh Mohapatra, and Tyler Pellek
+  venue: International Conference on Scientific Computing and Machine Learning
+  year: 2026
+  pdf: /pdfs/gmres.pdf
+  code: https://github.com/ryan-divan/GMRES_RL
+  image: /tn/images/gmres.png

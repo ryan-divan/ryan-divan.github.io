@@ -1,0 +1,11 @@
+# Ventures and other work.
+- title: EVAL Gaming
+  byline: Lead data analyst and co-founder, with Sekou Roland and Ibraheem Amin
+  when: August 2024 to present. Keller Center eLab Accelerator
+  description: Standardized, data-driven evaluation for high school esports players, connecting them to college scholarships. Built the pipelines for high-dimensional player data using statistical and machine learning methods, and the stats integration on evalgaming.com. Clients include the U.S. Military Academy at West Point and Garden State Esports.
+  link: https://evalgaming.com
+
+- title: Kachi
+  byline: With Dr. Bryan Quoc Le, Mendocino Food Consulting
+  when: "2025"
+  description: An app that ranks skincare products on efficacy, value, and markup. Took it from a spreadsheet to a web app with retrieval-augmented product analysis; exited to a client.
