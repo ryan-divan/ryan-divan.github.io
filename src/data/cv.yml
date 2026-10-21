@@ -1,0 +1,81 @@
+# RenderCV YAML format — https://docs.rendercv.com/
+# Used by the CV page when site.cv.format is 'rendercv'.
+
+cv:
+  name: Ryan Divan
+  email: ryan.divan@princeton.edu
+  website: https://ryandivan.com
+  social_networks:
+    - network: GitHub
+      username: ryan-divan
+    - network: LinkedIn
+      username: ryan-divan
+
+  sections:
+    education:
+      - institution: Princeton University
+        area: Mathematics
+        degree: A.B.
+        end_date: Expected May 2028
+        highlights:
+          - Minors in Applied Mathematics and Computer Science
+          - 'Selected coursework: Probability Theory (ORF 526, graduate), Information Theory (COS 585, graduate), The Probabilistic Method, Fluids and Computer-Assisted Proofs, Numerical Analysis, Reinforcement Learning, Algebra, Complex Analysis'
+
+    experience:
+      - company: UCLA Computational and Applied Mathematics
+        position: Undergraduate Researcher
+        start_date: '2026-06'
+        end_date: '2026-09'
+        highlights:
+          - 'Advisors: Andrea Bertozzi, Terence Tao'
+
+      - company: Princeton Program in Applied and Computational Mathematics
+        position: Undergraduate Researcher
+        start_date: '2025-10'
+        end_date: present
+        highlights:
+          - 'Advisor: Marc Aurèle Gilles'
+
+      - company: Princeton Mathematics
+        position: Directed Reading Program
+        start_date: '2026-02'
+        end_date: '2026-05'
+        highlights:
+          - 'Advisor: Liu Zhang'
+
+      - company: Department of Mathematics, Princeton University
+        position: Undergraduate Course Assistant
+        start_date: '2025-09'
+        end_date: present
+
+      - company: EVAL Gaming
+        position: Lead Data Analyst
+        start_date: '2024-08'
+        end_date: present
+
+    publications:
+      - title: 'Convergence rates of randomly pivoted methods for low-rank approximation'
+        authors:
+          - Ryan Divan
+          - Marc Aurèle Gilles
+        date: '2026'
+        journal: arXiv preprint arXiv:2609.06287
+        url: https://arxiv.org/abs/2609.06287
+
+      - title: 'Learning to Restart: Reinforcement Learning for Adaptive GMRES(m)'
+        authors:
+          - Ryan Divan
+          - Rishabh Mohapatra
+          - Tyler Pellek
+        date: '2026'
+        journal: International Conference on Scientific Computing and Machine Learning
+
+    skills:
+      - label: Programming
+        details: Python (NumPy, SciPy, PyTorch), MATLAB, Lean, R, Java
+      - label: Tools
+        details: Git, Neo4j, SQL, LaTeX
+
+    interests:
+      - label: Research
+        details: Randomized numerical linear algebra, low-rank approximation, numerical analysis, machine learning for scientific computing, formal mathematics in Lean

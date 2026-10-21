@@ -1,0 +1,21 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
+  "basics": {
+    "name": "Ryan Divan",
+    "label": "Undergraduate, Mathematics, Princeton University",
+    "email": "ryan.divan@princeton.edu",
+    "url": "https://ryandivan.com",
+    "profiles": [
+      { "network": "GitHub", "username": "ryan-divan", "url": "https://github.com/ryan-divan" },
+      { "network": "LinkedIn", "username": "ryan-divan", "url": "https://www.linkedin.com/in/ryan-divan" }
+    ]
+  },
+  "education": [
+    {
+      "institution": "Princeton University",
+      "area": "Mathematics",
+      "studyType": "A.B.",
+      "endDate": "Expected May 2028"
+    }
+  ]
+}
