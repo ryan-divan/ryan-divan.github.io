@@ -81,15 +81,14 @@ blockquote { background: var(--global-bg-color); border-left: 2px solid var(--gl
 
 .publications ol.bibliography li .teaser { border-radius: 8px; box-shadow: 3px 3px 6px #888; height: 123px; width: 270px; margin-top: 5px; margin-left: 5px; margin-bottom: 5px; object-fit: cover; }
 
-/* Added for project entries */
-.publications .entry-desc { margin: 0.35rem 0 0.2rem; }
-.publications .entry-note { font-style: italic; }
-.publications .pub-row .col-sm-3 { flex: 0 0 auto; padding: 0 15px 0 0; }
-.publications .pub-row .col-sm-9 { padding-left: 15px; }
-.publications ol.bibliography li .abbr { height: auto; }
-.publications ol.bibliography li .teaser { width: 200px; height: 120px; box-shadow: 0 1px 4px rgba(0,0,0,.25); }
-.publications ol.bibliography li { margin-bottom: 1.4rem; }
-@media screen and (max-width: 480px) {
-  .publications .pub-row .col-sm-3 { display: none; }
-  .publications .pub-row .col-sm-9 { padding-left: 0; }
-}
+
+/* Text citation list (applied-math style) */
+h3.pub-group { font-size: 1.05rem; margin: 1.2rem 0 0.4rem; }
+ul.pub-list { list-style: none; padding-left: 0; margin: 0 0 1rem; }
+ul.pub-list li { margin: 0 0 0.8rem; padding-left: 1.2rem; text-indent: -1.2rem; line-height: 1.5; }
+ul.pub-list .pub-title { font-weight: 600; }
+ul.pub-list .pub-links a { margin-right: 0.35rem; white-space: nowrap; }
+ul.pub-list .pub-links a::before { content: "["; }
+ul.pub-list .pub-links a::after { content: "]"; }
+ul.pub-list .pub-note { display: block; font-style: italic; }
+ul.pub-list li:target { background: rgba(62, 183, 240, 0.12); border-radius: 4px; }

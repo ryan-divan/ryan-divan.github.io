@@ -1,17 +1,23 @@
-<div class="publications">
-<ol class="bibliography">
-{% for e in site.data.publications %}
-<li>
-<div class="pub-row">
-  <div class="col-sm-3 abbr">{% if e.image %}<img src="{{ e.image }}" class="teaser img-fluid z-depth-1" alt="">{% endif %}</div>
-  <div class="col-sm-9">
-    <div class="title">{% if e.arxiv or e.pdf %}<a href="{% if e.arxiv %}{{ e.arxiv }}{% else %}{{ e.pdf }}{% endif %}">{{ e.title }}</a>{% else %}{{ e.title }}{% endif %}</div>
-    <div class="author">{{ e.authors }}</div>
-    <div class="periodical"><em>{{ e.venue }}</em>, {{ e.year }}.</div>
-    {% include entry-links.html %}
-  </div>
-</div>
-</li>
+{% assign groups = "preprint:Preprints|journal:Journal articles|conference:Conference papers" | split: "|" %}
+{% for g in groups %}
+  {% assign parts = g | split: ":" %}
+  {% assign items = site.data.publications | where: "type", parts[0] %}
+  {% if items.size > 0 %}
+<h3 class="pub-group">{{ parts[1] }}</h3>
+<ul class="pub-list">
+  {% for e in items %}
+  <li id="{{ e.id }}">
+    {{ e.authors }}. <span class="pub-title">{{ e.title }}</span>. <em>{{ e.venue }}</em>, {{ e.year }}.
+    <span class="pub-links">
+      {% if e.arxiv %}<a href="{{ e.arxiv }}">arXiv</a>{% endif %}
+      {% if e.doi %}<a href="{{ e.doi }}">DOI</a>{% endif %}
+      {% if e.pdf %}<a href="{{ e.pdf }}">PDF</a>{% endif %}
+      {% if e.code %}<a href="{{ e.code }}">Code</a>{% endif %}
+      {% if e.slides %}<a href="{{ e.slides }}">Slides</a>{% endif %}
+    </span>
+    {% if e.note %}<span class="pub-note">{{ e.note }}</span>{% endif %}
+  </li>
+  {% endfor %}
+</ul>
+  {% endif %}
 {% endfor %}
-</ol>
-</div>
