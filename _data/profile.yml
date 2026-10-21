@@ -1,0 +1,65 @@
+primary_name: "Ryan Divan"
+secondary_name: ""
+navbar_name: "Ryan Divan"
+
+positions:
+- name: Undergraduate, Mathematics (A.B. expected May 2028)
+- name: Princeton University
+
+
+email: "ryan.divan@princeton.edu"
+# cv_link: link-to-your-cv-file
+github: ryan-divan
+linkedin: ryan-divan
+
+short_bio_text_justify: false
+short_bio: >-
+  <p>
+    I'm a third-year mathematics student at Princeton University, minoring in applied mathematics and computer science.
+    I work on randomized algorithms for numerical linear algebra, especially randomly pivoted methods for low-rank approximation,
+    and on tools for AI-assisted formal mathematics.
+  </p>
+  <p>
+    I do research with Prof. <a href="https://ma-gilles.github.io" target="_blank">Marc Aurèle Gilles</a> in the Program in
+    Applied and Computational Mathematics. In summer 2026 I worked with the UCLA expMath group, advised by
+    Profs. Andrea Bertozzi and Terence Tao.
+  </p>
+  <p>
+    <strong>Research interests:</strong> randomized numerical linear algebra; low-rank approximation; numerical analysis;
+    machine learning for scientific computing; formal mathematics in Lean.
+  </p>
+
+portrait_url: /assets/images/photos/profile.png
+
+education:
+- name: Princeton University
+  logo: /assets/images/empty_300x200.png
+  position: >-
+    A.B. in Mathematics <br/>
+    Minors in Applied Mathematics and Computer Science
+  date: Expected May 2028
+
+experience:
+- name: UCLA Computational and Applied Mathematics
+  logo: /assets/images/empty_300x200.png
+  dept: "Advisors: Andrea Bertozzi, Terence Tao"
+  position: Undergraduate Researcher
+  date: Jun. 2026 - Sep. 2026
+- name: Princeton Program in Applied and Computational Mathematics
+  logo: /assets/images/empty_300x200.png
+  dept: "Advisor: Marc Aurèle Gilles"
+  position: Undergraduate Researcher
+  date: Oct. 2025 - present
+- name: Princeton Mathematics
+  logo: /assets/images/empty_300x200.png
+  dept: "Advisor: Liu Zhang"
+  position: Directed Reading Program
+  date: Feb. 2026 - May 2026
+- name: Department of Mathematics, Princeton University
+  logo: /assets/images/empty_300x200.png
+  position: Undergraduate Course Assistant
+  date: Sep. 2025 - present
+- name: EVAL Gaming
+  logo: /assets/images/empty_300x200.png
+  position: Lead Data Analyst
+  date: Aug. 2024 - present

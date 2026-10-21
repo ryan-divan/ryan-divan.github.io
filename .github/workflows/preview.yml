@@ -1,0 +1,58 @@
+# Reference workflow: build the template on a tpl/** branch, screenshot it, and push
+# the built site plus screenshots to preview/<name>. Adapt the BUILD step to the
+# template (copy the build commands from the template's own deploy workflow).
+name: Preview build
+on:
+  push:
+    branches: ["tpl/**"]
+permissions:
+  contents: write
+concurrency:
+  group: preview-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      # ---- BUILD (template has no deploy workflow; it targets GitHub Pages: Jekyll 3.x, Ruby 3.3) ----
+      - uses: ruby/setup-ruby@v1
+        with: { ruby-version: "3.3", bundler-cache: true }
+      - run: JEKYLL_ENV=production bundle exec jekyll build -d _preview_site
+
+      - name: Serve and screenshot
+        run: |
+          SITE="$PWD/_preview_site"; mkdir -p /tmp/shot screens; SCREENS="$PWD/screens"
+          cd /tmp/shot && npm init -y >/dev/null && npm i playwright@1 http-server@14 >/dev/null
+          npx playwright install --with-deps chromium
+          (npx http-server "$SITE" -p 8080 -s &) ; sleep 3
+          cat > shot.mjs <<'EOF'
+          import { chromium } from 'playwright';
+          const pages = (process.env.PAGES || '/').split(',');
+          const b = await chromium.launch();
+          for (const [tag, w] of [['desktop', 1280], ['mobile', 390]]) {
+            for (const p of pages) {
+              for (const scheme of ['light']) {
+                const pg = await b.newPage({ viewport: { width: w, height: 900 }, colorScheme: scheme });
+                await pg.goto('http://localhost:8080' + p, { waitUntil: 'networkidle' });
+                await pg.waitForTimeout(1500);
+                const name = (p === '/' ? 'home' : p.replace(/[^a-z0-9]+/gi, '-').replace(/^-|-$/g, ''));
+                await pg.screenshot({ path: `${process.env.SCREENS}/${tag}-${name}.png`, fullPage: true });
+                await pg.close();
+              }
+            }
+          }
+          await b.close();
+          EOF
+          SCREENS="$SCREENS" PAGES="${PAGES:-/}" node shot.mjs
+        env:
+          PAGES: "/,/publications.html,/research.html"
+
+      - name: Push preview branch
+        run: |
+          NAME="${GITHUB_REF_NAME#tpl/}"
+          mkdir -p /tmp/out && cp -r _preview_site /tmp/out/site && cp -r screens /tmp/out/screens
+          cd /tmp/out && git init -q && git checkout -q -b "preview/$NAME"
+          git add -A && git -c user.name=preview-bot -c user.email=preview@users.noreply.github.com commit -qm "Preview build of $NAME"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" "preview/$NAME"
