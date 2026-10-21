@@ -30,5 +30,5 @@ I do research with Prof. [Marc Aurèle Gilles](https://ma-gilles.github.io) in t
 
 ## Other Work
 
-- **[EVAL Gaming](https://evalgaming.com)**, co-founder and lead data analyst, starting in 2024. Built standardized player evaluations for high school esports; clients included West Point.
+- **[EVAL Gaming](https://evalgaming.com)**, co-founder and lead data analyst, 2024–2026. Built standardized player evaluations for high school esports; clients included West Point.
 - **Kachi**, with Mendocino Food Consulting, 2025. A web app scoring skincare products on efficacy, value, and markup; later exited to a client.
