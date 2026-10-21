@@ -1,4 +1,4 @@
-# Build the Astro site on every pull request (as a check) and deploy it to
+# Build the Jekyll site on every pull request (as a check) and deploy it to
 # GitHub Pages on every push to master.
 name: Deploy site
 
@@ -23,27 +23,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/configure-pages@v5
+      - name: Build with Jekyll
+        uses: actions/jekyll-build-pages@v1
         with:
-          node-version: 22
-          cache: npm
-      - run: npm ci
-      # `npm run build` also runs the postbuild search indexing (pagefind).
-      - run: npm run build
-      - name: Process HTML links (from the template's deploy workflow)
-        uses: shravanngoswamii/html-link-action@v1
-        with:
-          site-dir: dist
-          nofollow: true
-          noopener: true
-          noreferrer: true
-          external-target-blank: true
-          strip-tracking-params: true
-          check-links: false
-      - run: touch dist/.nojekyll
+          source: ./
+          destination: ./_site
       - uses: actions/upload-pages-artifact@v3
-        with:
-          path: dist
 
   deploy:
     if: github.event_name != 'pull_request'
