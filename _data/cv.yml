@@ -1,0 +1,77 @@
+cv:
+  name: Ryan Divan
+  label: Undergraduate, Mathematics, Princeton University
+  email: ryan.divan@princeton.edu
+  website: https://ryandivan.com
+
+  social_networks:
+    - network: GitHub
+      username: ryan-divan
+    - network: LinkedIn
+      username: ryan-divan
+
+  sections:
+    Education:
+      - institution: Princeton University
+        url: https://www.princeton.edu
+        area: Minors in Applied Mathematics and Computer Science
+        degree: A.B. in Mathematics (expected May 2028)
+        date: 2028
+        highlights:
+          - "Selected coursework: Probability Theory (ORF 526, graduate), Information Theory (COS 585, graduate), The Probabilistic Method, Fluids and Computer-Assisted Proofs, Numerical Analysis, Reinforcement Learning, Algebra, Complex Analysis."
+
+    Experience:
+      - company: UCLA Computational and Applied Mathematics
+        position: Undergraduate Researcher
+        start_date: 2026-06
+        end_date: 2026-09
+        summary: "Advisors: Andrea Bertozzi, Terence Tao"
+
+      - company: Princeton Program in Applied and Computational Mathematics
+        position: Undergraduate Researcher
+        start_date: 2025-10
+        end_date: present
+        summary: "Advisor: Marc Aurèle Gilles"
+
+      - company: Princeton Mathematics
+        position: Directed Reading Program
+        start_date: 2026-02
+        end_date: 2026-05
+        summary: "Advisor: Liu Zhang"
+
+      - company: Department of Mathematics, Princeton University
+        position: Undergraduate Course Assistant
+        start_date: 2025-09
+        end_date: present
+        highlights:
+          - Office hours and problem sessions for Introduction to Analysis, Numerical Analysis, and Honors Linear Algebra.
+
+      - company: EVAL Gaming
+        position: Co-founder and Lead Data Analyst
+        url: https://evalgaming.com
+        start_date: 2024-08
+        end_date: present
+        highlights:
+          - Standardized player evaluations for high school esports, built on statistical and machine learning models; clients include West Point.
+          - Keller Center eLab Accelerator.
+
+    Talks:
+      - bullet: "Numerical methods for the radiative transport equation. Texas A&M PDE Summer School, May 2026. [Slides](/assets/pdf/radiation_transport.pdf)"
+
+    Other Work:
+      - bullet: "Kachi, with Mendocino Food Consulting, 2025. A web app scoring skincare products on efficacy, value, and markup; later exited to a client."
+
+    Skills:
+      - name: Programming
+        keywords:
+          - Python (NumPy, SciPy, PyTorch)
+          - MATLAB
+          - Lean
+          - R
+          - Java
+      - name: Tools
+        keywords:
+          - Git
+          - Neo4j
+          - SQL
+          - LaTeX
