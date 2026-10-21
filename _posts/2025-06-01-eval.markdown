@@ -1,12 +1,12 @@
 ---
 layout: post
 title:  "EVAL Gaming"
-date:   2025-06-02 22:21:59 +00:00
+date:   2024-08-01 12:00:00 +00:00
 image: /images/eval.jpg
 categories: venture
 author: "Ryan Divan"
-authors: "Co-founder, with Sekou Roland and Ibraheem Amin"
-venue: "Keller Center eLab Accelerator"
+authors: "Lead data analyst, co-founded with Sekou Roland and Ibraheem Amin"
+period: "August 2024–present. Keller Center eLab Accelerator"
 website: https://evalgaming.com
 ---
-Standardized, data-driven evaluation for high school esports players, connecting them to college scholarships. I lead development of the stats pipelines for Rocket League, Super Smash Bros. Ultimate, and Valorant, built on developer and community APIs. Clients include the U.S. Military Academy at West Point and Garden State Esports, and we've received grants from the Keller Center and Princeton Student Ventures.
+Standardized, data-driven evaluation for high school esports players, connecting them to college scholarships. I built the pipelines for high-dimensional player data using statistical and machine learning methods, and designed key features and the stats integration on evalgaming.com. Clients include the U.S. Military Academy at West Point and Garden State Esports, and we've received grants from the Keller Center and Princeton Student Ventures.

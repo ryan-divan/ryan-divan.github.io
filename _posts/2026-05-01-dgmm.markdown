@@ -1,12 +1,11 @@
 ---
 layout: post
-title:  "Randomized Kernel Approximation for the Diagonal-Weighted Generalized Method of Moments"
+title:  "Low-Rank Kernel Approximation for Gaussian Mixture Models"
 date:   2026-05-01 12:00:00 +00:00
 image: /images/dgmm.png
 categories: previous-research
 author: "Ryan Divan"
-authors: "Mentored by Liu Zhang"
+authors: "Directed reading with Liu Zhang"
 venue: "Princeton Mathematics Directed Reading Program"
-forthcoming: "paper"
 ---
-Building on <a href="https://arxiv.org/abs/2507.20459">Zhang's work on DGMM</a>, I studied low-rank kernel approximation for Gaussian mixture models, then proved and empirically checked high-probability error bounds for several Nyström approximation schemes applied to the matrices that arise in DGMM.
+Proved error bounds for low-rank factorization algorithms applied to kernels arising in Gaussian mixture models (including the <a href="https://arxiv.org/abs/2507.20459">diagonal-weighted generalized method of moments</a>) and tensor problems. Now applying ridge leverage score sampling to GMM kernels, with results in preparation for JMM 2027.

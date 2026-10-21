@@ -1,11 +1,11 @@
 ---
 layout: post
-title:  "Randomly Pivoted LU Factorization"
-date:   2025-03-01 12:00:00 +00:00
-image: /images/LU.png
+title:  "Random Sampling for Matrix Factorizations and Linear Solvers"
+date:   2025-10-01 12:00:00 +00:00
+image: /images/rpchol.jpg
 categories: current-research
 author: "Ryan Divan"
-authors: "With Prof. Marc Gilles, Princeton University"
-period: "2025–present"
+authors: "With Prof. Marc Gilles, Princeton Program in Applied and Computational Mathematics"
+period: "October 2025–present"
 ---
-Extending the theory and implementation of randomly pivoted LU, building on <a href="https://arxiv.org/abs/2601.22344">Gilles and Wilber (2026)</a> and the randomly pivoted Cholesky algorithm of <a href="https://arxiv.org/abs/2207.06503">Chen et al. (2024)</a>.
+Developing theory for random sampling schemes in matrix factorization and linear system solvers. This work produced the best available bounds for randomly pivoted LU under spectral decay assumptions (see the preprint above), building on <a href="https://arxiv.org/abs/2601.22344">Gilles and Wilber (2026)</a> and <a href="https://arxiv.org/abs/2207.06503">Chen et al. (2024)</a>.

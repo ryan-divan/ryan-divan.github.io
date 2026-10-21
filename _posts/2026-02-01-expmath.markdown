@@ -1,11 +1,11 @@
 ---
 layout: post
-title:  "expMath: Scalable Collaborative Human–AI Reasoning in Mathematics"
-date:   2026-02-01 12:00:00 +00:00
+title:  "Knowledge Graphs for Autoformalization in Lean"
+date:   2026-06-01 12:00:00 +00:00
 image: /images/expmath.png
 categories: current-research
 author: "Ryan Divan"
-authors: "UCLA expMath group, led by Profs. Andrea Bertozzi and Terence Tao"
-period: "2026–present"
+authors: "UCLA expMath group, advised by Profs. Andrea Bertozzi and Terence Tao"
+period: "Summer 2026"
 ---
-Building interactive tools and reasoning models that support human–AI collaboration in mathematics, with a focus on formal theorem proving in Lean.
+Built bipartite knowledge graph construction and completion in Neo4j to support autoformalization of mathematics in Lean. The work was featured at IPAM in Andrea Bertozzi's talk "Verification, Mathematics, and Algorithms in the Age of AI." Papers forthcoming on knowledge graph construction and on LLM-assisted Lean formalization for PDEs.
