@@ -1,14 +1,25 @@
-# updated website
+# ryandivan.com
 
-This repo is built on a fork of **Jekyll Now** from [this repository](https://github.com/barryclark/jekyll-now). **Jekyll** is a static site generator that's perfect for GitHub hosted blogs ([Jekyll Repository](https://github.com/jekyll/jekyll))
+Personal academic website, built with the [Astro Scholar](https://github.com/shravanngoswamii/astro-scholar) theme by Shravan Goswami (MIT license). Every push to `master` builds and deploys the site to GitHub Pages; pull requests get a build check.
 
-The website design is just a modification of [Jon Barron's website](https://jonbarron.info/) and is converted for my own use, re-purposing my old markdown posts. **Feel free to use template for your own purposes**, but please respect copyright for all the images/content in my `images`, `pdfs`, `_posts` folders. 
+## Where to edit things
 
+| What | File |
+| --- | --- |
+| Name, contact, social links, CV link | `src/consts.ts` |
+| Home page bio and news | `src/pages/index.astro` |
+| About page (education, experience, teaching, talks, other work, coursework) | `src/pages/about.astro` |
+| Publications | `src/data/publications.bib` (BibTeX) |
+| Highlighted author (you) | `src/data/authors.json` |
+| Research projects | `src/data/projects.json`, images in `public/projects/` |
+| Photo, favicon, PDFs | `public/` (`profile.png`, `favicon.*`, `pdfs/`) |
 
+To add a CV link, put the PDF in `public/` and set `CV_URL` in `src/consts.ts`.
 
-## issues
-* In general, jekyll will try to build a full page for every post. I skip that by forcing `permalink: /`. This creates multiple entries in sitemap.xml for index.html but is otherwise fine. 
-* If you want multiple paragraphs, consider using `excerpt_separator: <!--more-->` in `_config.yml`, for my own use I didn't need this. 
-* My own posts have lots of extra stuff left over from my old jekyll design ("author", long descriptions, etc.), feel free to ignore them
-* I use thumbnails, so I can upload arbitrary sized images but then only display small ones. The `_make_thumbnails.sh` script generates them and the html template looks in `tn/` for all images. 
-* I have three categories of post with slightly differerent formatting, so changing sizing requires edits in multiple paces. 
+## Run locally
+
+```sh
+npm install
+npm run dev      # http://localhost:4321
+npm run build    # production build in dist/
+```

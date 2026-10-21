@@ -1,0 +1,57 @@
+# Build the Astro site on every pull request (as a check) and deploy it to
+# GitHub Pages on every push to master.
+name: Deploy site
+
+on:
+  push:
+    branches: ["master"]
+  pull_request:
+    branches: ["master"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      # `npm run build` also runs the postbuild search indexing (pagefind).
+      - run: npm run build
+      - name: Process HTML links (from the template's deploy workflow)
+        uses: shravanngoswamii/html-link-action@v1
+        with:
+          site-dir: dist
+          nofollow: true
+          noopener: true
+          noreferrer: true
+          external-target-blank: true
+          strip-tracking-params: true
+          check-links: false
+      - run: touch dist/.nojekyll
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    if: github.event_name != 'pull_request'
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

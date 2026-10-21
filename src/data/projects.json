@@ -1,0 +1,36 @@
+[
+  {
+    "id": "randomized-low-rank",
+    "title": "Randomized Low-Rank Approximation",
+    "description": "With Prof. Marc Aurèle Gilles (Princeton PACM), Oct 2025–present. Randomly pivoted Cholesky, QR, and LU build low-rank approximations by sampling rows and columns at random. We proved convergence rates that depend on how quickly the singular values decay, including the best available bounds for randomly pivoted LU (see preprint). Now studying random sampling schemes for other factorizations and for linear system solvers.",
+    "year": 2025,
+    "status": "Ongoing",
+    "authors": ["ryan-divan", "Marc Aurèle Gilles"],
+    "link": "https://arxiv.org/abs/2609.06287"
+  },
+  {
+    "id": "expmath-knowledge-graphs",
+    "title": "Knowledge Graphs for Autoformalization in Lean",
+    "description": "UCLA expMath group, advised by Profs. Andrea Bertozzi and Terence Tao, Summer 2026. Built bipartite knowledge graph construction and completion in Neo4j to support autoformalization in Lean. Featured in Andrea Bertozzi's IPAM talk \"Verification, Mathematics, and Algorithms in the Age of AI.\" Papers forthcoming on knowledge graph construction and on LLM-assisted Lean formalization for PDEs.",
+    "year": 2026,
+    "status": "Summer 2026",
+    "authors": ["ryan-divan"]
+  },
+  {
+    "id": "gmm-kernel-approximation",
+    "title": "Low-Rank Kernel Approximation for Gaussian Mixture Models",
+    "description": "Directed Reading Program, Princeton Mathematics, mentored by Liu Zhang, Spring 2026. Proved error bounds for low-rank factorization algorithms on kernels arising in Gaussian mixture models and tensor problems; now applying ridge leverage score sampling to GMM kernels, with results in preparation for JMM 2027.",
+    "year": 2026,
+    "status": "Ongoing",
+    "authors": ["ryan-divan"]
+  },
+  {
+    "id": "radiative-transport",
+    "title": "Numerical Methods for the Radiative Transport Equation",
+    "description": "Texas A&M PDE Summer School, Summer 2026. Proved well-posedness for the radiative transport equation (models inertial confinement fusion) and built a solver combining streamline upwind Petrov–Galerkin with discrete ordinates.",
+    "year": 2026,
+    "status": "Summer 2026",
+    "authors": ["ryan-divan", "Rishi Dadlani", "Sanandan Ojha", "Gavin Ratcliff"],
+    "link": "https://github.com/ryan-divan/radiation-transport"
+  }
+]

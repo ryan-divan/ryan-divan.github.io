@@ -1,0 +1,16 @@
+[
+  {
+    "id": "ryan-divan",
+    "name": "Ryan Divan",
+    "title": "Undergraduate, Mathematics",
+    "role": "Princeton University",
+    "bio": "Third-year mathematics student at Princeton University, minoring in applied mathematics and computer science. Works on randomized algorithms for numerical linear algebra, especially randomly pivoted methods for low-rank approximation, and on tools for AI-assisted formal mathematics.",
+    "avatar": "/profile.png",
+    "website": "https://ryandivan.com",
+    "github": "https://github.com/ryan-divan",
+    "linkedin": "https://www.linkedin.com/in/ryan-divan",
+    "email": "ryan.divan@princeton.edu",
+    "sortOrder": 0,
+    "alumni": false
+  }
+]
