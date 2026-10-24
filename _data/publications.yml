@@ -13,4 +13,5 @@ main:
     conference: International Conference on Scientific Computing and Machine Learning, 2026.
     pdf: ./assets/files/gmres.pdf
     code: https://github.com/ryan-divan/GMRES_RL
+    others: <a href="./assets/files/gmres-poster.pdf" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Poster</a>
     image: ./assets/img/work/gmres-rl.png
