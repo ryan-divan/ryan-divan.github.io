@@ -20,6 +20,8 @@ I do research with Prof. [Marc Aurèle Gilles](https://ma-gilles.github.io) in t
 
 ## News
 
+- **[Jan. 2027]** Presenting "[Low-rank Nyström approximation for polynomial kernels in Gaussian mixture estimation](https://meetings.ams.org/math/jmm2027/meetingapp.cgi/Paper/72556)" with Liu Zhang at the Joint Mathematics Meetings (JMM 2027) in Chicago.
+- **[Nov. 2026]** Presenting on numerical methods for the radiative transport equation at the [Undergraduate Mathematics Symposium](https://mscsuic.github.io/ums/) (UMS 2026) at the University of Illinois Chicago ([slides](./assets/files/radiation_transport.pdf)).
 - **[Sep. 2026]** New preprint with Marc Aurèle Gilles on convergence rates of randomly pivoted low-rank approximation, [on arXiv](https://arxiv.org/abs/2609.06287).
 - **[Summer 2026]** Joined the UCLA expMath group; our knowledge graph work for Lean was featured at IPAM.
 - **[May 2026]** Talk on numerical methods for radiative transport at the Texas A&M PDE Summer School ([slides](./assets/files/radiation_transport.pdf)).
